@@ -1,0 +1,442 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+body{
+    background-color:#2D1E6B ;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Geom' , sans-serif;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+
+
+header img {
+
+      width: 100px;
+      height: 80px;
+      mix-blend-mode: color-dodge;
+      
+
+}
+header {
+    
+    
+    margin:  auto;
+    width: 80%;
+    height: 10vh;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    color: #fff;
+    border-bottom: 2px solid white;
+    
+    
+}
+#nav-links{
+    display: flex;
+    justify-content:space-between;
+    gap:30px;
+    list-style: none;
+    font-weight: 200;
+    cursor: pointer;
+}
+
+main{
+  
+    display: flex;
+    position: relative;
+    justify-content: flex-end;
+   
+   
+    color: #fff;
+}
+.left-main {
+    padding-left:10vw;
+     padding-top:20vh;
+     width:40%;
+     flex-shrink: 0;
+     display: flex;
+     flex-direction: column;
+     gap: 20px;
+     
+    
+     
+     
+}
+.right-main{
+    mix-blend-mode:lighten;
+    width:60%;
+   
+    height: 100%;
+   
+}
+.right-main img{
+    width:100%;
+    height: 100vh;
+    padding-top: 10vh;
+}
+
+#big-text{
+    font-size:30px;
+    font-weight: 200;
+}
+.left-main  .buttons{
+    display: flex;
+    justify-content: flex-start;
+    gap:10px;
+    
+}
+.left-main  .Overview{
+    display: flex;
+    justify-content: space-between;
+    
+}
+.left-main  .Overview h6{
+    font-weight: 100;
+}
+.left-main  .Overview .Overview-items{
+    font-weight: 200;
+}
+.gradiunt-text{
+    color: rgb(226, 68, 187);
+}
+.buttons .btn{
+   border: 1px solid rgb(213, 196, 208) ;
+   padding: 5px 10px;
+   transform: skewX(-20deg);
+   cursor: pointer;
+}
+.buttons .btn1{
+    background-color: rgb(226, 68, 187);
+}
+.buttons .btn1:hover{
+    background-color: white;
+    color: rgb(226, 68, 187)
+
+}
+.buttons .btn:hover{
+    transform:scale(1.1);
+    transform: skewX(-20deg)
+}
+ #Band{
+    display: flex;
+    justify-content: space-around;
+    color: white;
+    font-size: 25px;
+    font-family:sans-serif;
+    font-weight: 400;
+     background: rgba(183, 175, 175, 0.3);
+    transform: rotate(-3deg);
+    text-transform: capitalize;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    
+    
+ }
+  #Band i{
+    color: rgb(245, 108, 217);
+    font-size: 18px;
+    padding: 3px;
+    overflow: hidden;
+  }
+ 
+#Band div {
+    display:flex ;
+}
+
+#chose-section{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 10px;
+    margin-top: 30px;
+    color: white;
+}
+#chose-section .text-items{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+#chose-section .text-items h2{
+    font-size: 30px;
+    text-transform: uppercase;
+}
+#chose-section .text-items p{
+    padding:  3% 20%;
+    font-weight: 100;
+}
+#chose-section .img-items{
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    gap: 30px;
+    
+}
+#chose-section .img-items img {
+    box-shadow: 3px 3px 2px rgb(39, 39, 83);
+    width:100%;
+}
+#chose-section .buttons{
+    display: flex;
+    padding-top:20px ;
+}
+
+#Box-section{
+    width: 80%;
+    height:70vh;
+    color:white;
+    margin: 60px auto;
+    display: flex;
+    border: 1px solid rgb(28, 28, 80);
+    background-color: #241757;
+    
+    
+}  
+#Box-section div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+#Box-section div p{
+    padding: 30px;
+    font-weight: 100;
+}
+#Box-section div h2 {
+    font-size: 35px;
+    font-weight: 700;
+    text-transform: uppercase;
+
+
+}
+#Box-section div .btn{
+    border: 1px solid rgb(213, 196, 208) ;
+   padding: 5px 10px;
+   transform: skewX(-20deg);
+   cursor: pointer;
+   width: 150px;
+   background: linear-gradient(to right, #ee80d4, #cf2095)
+
+}
+
+#Box-section .lef{
+    width:100%;
+    
+}
+
+#Box-section .right{
+    padding-top: 100px;
+}
+#Box-section .left img{
+       height: 100%;
+       
+}
+
+#Buttons-Section{
+    display: flex;
+    width: 80%;
+    margin: auto;
+    color: white;
+    font-size: 300;
+    text-transform: uppercase;
+    justify-content: center;
+    gap: 30px;
+}
+#Buttons-Section div{
+    border: 1px solid white;
+    padding: 5px 10px;
+    transform: skew(-10deg);
+    font-weight: 100;
+}
+#Buttons-Section  .btn{
+    background: linear-gradient(to right, #ee80d4, #cf2095);
+     cursor: pointer;
+}
+
+#card-Section{
+    width: 60%;
+    margin: 40px auto;
+    color: white;
+     display: flex;
+     justify-content: center;
+     gap:40px;
+    
+}
+#card-Section .card-item{
+    width:25%;
+   
+    background-color:#2b1e5e;
+    box-shadow: -5px -5px 1px #2a1f58 ;
+}
+#card-Section .card-item .item img{
+    width:100%;
+    height:150px;
+    padding: 5px;
+}
+#card-Section .card-item .item .user img{
+    width:40px;
+    height: 40px;
+    
+}
+#card-Section .card-item .item .user{
+    display: flex;
+    font-size: 15px;
+    font-weight: 100;
+    padding: 5px;
+}
+
+#card-Section .btn{
+    border: 1px solid white;
+    padding: 5px 10px;
+    transform: skew(-10deg);
+    font-weight: 100;
+    width: 90%;
+    margin: 5px auto;
+    text-align: center;
+      background: linear-gradient(to right, #ee80d4, #cf2095);
+     cursor: pointer;
+}
+
+footer {
+    padding: 30px;
+    color: white;
+    width: 100%;
+    height: 500px;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:linear-gradient(to right  , #2D1E6B ,#2D1E6B ,#31084b );
+}
+
+footer .items > img {
+    width: 100px;
+    height: 70px;
+    mix-blend-mode: color-dodge;
+}
+footer .items ul{
+    position: relative;
+    left: 40px;
+    top:10px;
+    font-weight: 100;
+    
+
+}
+
+@media (max-width: 768px) {
+
+header {
+    width: 95%;
+    flex-direction: column;
+    height: auto;
+    gap: 10px;
+}
+
+#nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+}
+
+main {
+    flex-direction: column;
+    align-items: center;
+}
+
+.left-main {
+    width: 100%;
+    padding: 20px;
+    text-align: center;
+}
+
+.right-main {
+    width: 100%;
+}
+
+.right-main img {
+    height: auto;
+    padding-top: 20px;
+}
+
+/* Band */
+#Band {
+    flex-direction: column;
+    font-size: 18px;
+    gap: 10px;
+}
+
+/* Choose section */
+#chose-section .img-items {
+    flex-direction: column;
+    align-items: center;
+}
+
+#chose-section .text-items p {
+    padding: 10px;
+}
+
+/* Box section */
+#Box-section {
+    width: 95%;
+    height: auto;
+    flex-direction: column;
+}
+
+#Box-section .right {
+    padding-top: 20px;
+}
+
+/* Buttons section */
+#Buttons-Section {
+    flex-wrap: wrap;
+}
+
+/* Card section */
+#card-Section {
+    width: 95%;
+    flex-direction: column;
+}
+
+#card-Section .card-item {
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    height: auto;
+    gap: 30px;
+}
+
+footer {
+    flex-direction: column;
+}
+}
+@media (max-width: 1024px) {
+
+header {
+    width: 90%;
+}
+
+.left-main {
+    width: 50%;
+}
+
+.right-main {
+    width: 50%;
+}
+
+#card-Section {
+    width: 80%;
+}
+
+#card-Section .card-item {
+    width: 45%;
+}
+}
+
